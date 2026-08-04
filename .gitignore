@@ -25,3 +25,6 @@ core.*
 # Arquivos do sistema operacional
 .DS_Store
 Thumbs.db
+
+# Configurações locais do VS Code
+/.vscode/
